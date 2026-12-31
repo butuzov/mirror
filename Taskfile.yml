@@ -89,7 +89,7 @@ tasks:
         cmd: go install -trimpath -v -ldflags="-w -s" ./cmd/mirror
 
     # Linter ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    lints: golangci-lint run --no-config ./...
+    lints: golangci-lint run ./...
 
     # Other
     cover:
