@@ -12,62 +12,62 @@ import (
 func main_regexp() {
 	{
 		
-		_,_ = regexp.Match("foo", []byte("foobar")) // want `avoid allocations with regexp\.MatchString`
+		_, _ = regexp.Match("foo", []byte("foobar")) // want `avoid allocations with regexp\.MatchString`
 	}
 
 	{
 		
-		_,_ = regexp.Match("foo", []byte{'f','o','o','b','a','r'}) 
+		_, _ = regexp.Match("foo", []byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
 		
-		_,_ = Match("foo", []byte("foobar")) // want `avoid allocations with regexp\.MatchString`
+		_, _ = Match("foo", []byte("foobar")) // want `avoid allocations with regexp\.MatchString`
 	}
 
 	{
 		
-		_,_ = Match("foo", []byte{'f','o','o','b','a','r'}) 
+		_, _ = Match("foo", []byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
 		
-		_,_ = pkg.Match("foo", []byte("foobar")) // want `avoid allocations with regexp\.MatchString`
+		_, _ = pkg.Match("foo", []byte("foobar")) // want `avoid allocations with regexp\.MatchString`
 	}
 
 	{
 		
-		_,_ = pkg.Match("foo", []byte{'f','o','o','b','a','r'}) 
+		_, _ = pkg.Match("foo", []byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
 		
-		_,_ = regexp.MatchString("foo", string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with regexp\.Match`
+		_, _ = regexp.MatchString("foo", string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with regexp\.Match`
 	}
 
 	{
 		
-		_,_ = regexp.MatchString("foo", "foobar") 
+		_, _ = regexp.MatchString("foo", "foobar") 
 	}
 
 	{
 		
-		_,_ = MatchString("foo", string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with regexp\.Match`
+		_, _ = MatchString("foo", string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with regexp\.Match`
 	}
 
 	{
 		
-		_,_ = MatchString("foo", "foobar") 
+		_, _ = MatchString("foo", "foobar") 
 	}
 
 	{
 		
-		_,_ = pkg.MatchString("foo", string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with regexp\.Match`
+		_, _ = pkg.MatchString("foo", string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with regexp\.Match`
 	}
 
 	{
 		
-		_,_ = pkg.MatchString("foo", "foobar") 
+		_, _ = pkg.MatchString("foo", "foobar") 
 	}
 
 	{
@@ -77,7 +77,7 @@ func main_regexp() {
 
 	{
 		re := regexp.MustCompile(".*")
-		_ = re.FindAllIndex([]byte{'f','o','o','b','a','r'}, 1) 
+		_ = re.FindAllIndex([]byte{'f', 'o', 'o', 'b', 'a', 'r'}, 1) 
 	}
 
 	{
@@ -87,7 +87,7 @@ func main_regexp() {
 
 	{
 		re := MustCompile(".*")
-		_ = re.FindAllIndex([]byte{'f','o','o','b','a','r'}, 1) 
+		_ = re.FindAllIndex([]byte{'f', 'o', 'o', 'b', 'a', 'r'}, 1) 
 	}
 
 	{
@@ -97,12 +97,12 @@ func main_regexp() {
 
 	{
 		re := pkg.MustCompile(".*")
-		_ = re.FindAllIndex([]byte{'f','o','o','b','a','r'}, 1) 
+		_ = re.FindAllIndex([]byte{'f', 'o', 'o', 'b', 'a', 'r'}, 1) 
 	}
 
 	{
 		re := regexp.MustCompile(".*")
-		_ = re.FindAllStringIndex(string([]byte{'f','o','o','b','a','r'}), 1) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindAllIndex`
+		_ = re.FindAllStringIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), 1) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindAllIndex`
 	}
 
 	{
@@ -112,7 +112,7 @@ func main_regexp() {
 
 	{
 		re := MustCompile(".*")
-		_ = re.FindAllStringIndex(string([]byte{'f','o','o','b','a','r'}), 1) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindAllIndex`
+		_ = re.FindAllStringIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), 1) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindAllIndex`
 	}
 
 	{
@@ -122,7 +122,7 @@ func main_regexp() {
 
 	{
 		re := pkg.MustCompile(".*")
-		_ = re.FindAllStringIndex(string([]byte{'f','o','o','b','a','r'}), 1) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindAllIndex`
+		_ = re.FindAllStringIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), 1) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindAllIndex`
 	}
 
 	{
@@ -132,7 +132,7 @@ func main_regexp() {
 
 	{
 		re := regexp.MustCompile(".*")
-		_ = re.FindAllStringSubmatchIndex(string([]byte{'f','o','o','b','a','r'}), 1) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindAllSubmatchIndex`
+		_ = re.FindAllStringSubmatchIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), 1) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindAllSubmatchIndex`
 	}
 
 	{
@@ -142,7 +142,7 @@ func main_regexp() {
 
 	{
 		re := MustCompile(".*")
-		_ = re.FindAllStringSubmatchIndex(string([]byte{'f','o','o','b','a','r'}), 1) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindAllSubmatchIndex`
+		_ = re.FindAllStringSubmatchIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), 1) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindAllSubmatchIndex`
 	}
 
 	{
@@ -152,7 +152,7 @@ func main_regexp() {
 
 	{
 		re := pkg.MustCompile(".*")
-		_ = re.FindAllStringSubmatchIndex(string([]byte{'f','o','o','b','a','r'}), 1) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindAllSubmatchIndex`
+		_ = re.FindAllStringSubmatchIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), 1) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindAllSubmatchIndex`
 	}
 
 	{
@@ -167,7 +167,7 @@ func main_regexp() {
 
 	{
 		re := regexp.MustCompile(".*")
-		_ = re.FindAllSubmatchIndex([]byte{'f','o','o','b','a','r'}, 1) 
+		_ = re.FindAllSubmatchIndex([]byte{'f', 'o', 'o', 'b', 'a', 'r'}, 1) 
 	}
 
 	{
@@ -177,7 +177,7 @@ func main_regexp() {
 
 	{
 		re := MustCompile(".*")
-		_ = re.FindAllSubmatchIndex([]byte{'f','o','o','b','a','r'}, 1) 
+		_ = re.FindAllSubmatchIndex([]byte{'f', 'o', 'o', 'b', 'a', 'r'}, 1) 
 	}
 
 	{
@@ -187,7 +187,7 @@ func main_regexp() {
 
 	{
 		re := pkg.MustCompile(".*")
-		_ = re.FindAllSubmatchIndex([]byte{'f','o','o','b','a','r'}, 1) 
+		_ = re.FindAllSubmatchIndex([]byte{'f', 'o', 'o', 'b', 'a', 'r'}, 1) 
 	}
 
 	{
@@ -197,7 +197,7 @@ func main_regexp() {
 
 	{
 		re := regexp.MustCompile(".*")
-		_ = re.FindIndex([]byte{'f','o','o','b','a','r'}) 
+		_ = re.FindIndex([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
@@ -207,7 +207,7 @@ func main_regexp() {
 
 	{
 		re := MustCompile(".*")
-		_ = re.FindIndex([]byte{'f','o','o','b','a','r'}) 
+		_ = re.FindIndex([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
@@ -217,12 +217,12 @@ func main_regexp() {
 
 	{
 		re := pkg.MustCompile(".*")
-		_ = re.FindIndex([]byte{'f','o','o','b','a','r'}) 
+		_ = re.FindIndex([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
 		re := regexp.MustCompile(".*")
-		_ = re.FindStringIndex(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindIndex`
+		_ = re.FindStringIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindIndex`
 	}
 
 	{
@@ -232,7 +232,7 @@ func main_regexp() {
 
 	{
 		re := MustCompile(".*")
-		_ = re.FindStringIndex(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindIndex`
+		_ = re.FindStringIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindIndex`
 	}
 
 	{
@@ -242,7 +242,7 @@ func main_regexp() {
 
 	{
 		re := pkg.MustCompile(".*")
-		_ = re.FindStringIndex(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindIndex`
+		_ = re.FindStringIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindIndex`
 	}
 
 	{
@@ -252,7 +252,7 @@ func main_regexp() {
 
 	{
 		re := regexp.MustCompile(".*")
-		_ = re.FindStringSubmatchIndex(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindSubmatchIndex`
+		_ = re.FindStringSubmatchIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindSubmatchIndex`
 	}
 
 	{
@@ -262,7 +262,7 @@ func main_regexp() {
 
 	{
 		re := MustCompile(".*")
-		_ = re.FindStringSubmatchIndex(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindSubmatchIndex`
+		_ = re.FindStringSubmatchIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindSubmatchIndex`
 	}
 
 	{
@@ -272,7 +272,7 @@ func main_regexp() {
 
 	{
 		re := pkg.MustCompile(".*")
-		_ = re.FindStringSubmatchIndex(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindSubmatchIndex`
+		_ = re.FindStringSubmatchIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.FindSubmatchIndex`
 	}
 
 	{
@@ -287,7 +287,7 @@ func main_regexp() {
 
 	{
 		re := regexp.MustCompile(".*")
-		_ = re.FindSubmatchIndex([]byte{'f','o','o','b','a','r'}) 
+		_ = re.FindSubmatchIndex([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
@@ -297,7 +297,7 @@ func main_regexp() {
 
 	{
 		re := MustCompile(".*")
-		_ = re.FindSubmatchIndex([]byte{'f','o','o','b','a','r'}) 
+		_ = re.FindSubmatchIndex([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
@@ -307,7 +307,7 @@ func main_regexp() {
 
 	{
 		re := pkg.MustCompile(".*")
-		_ = re.FindSubmatchIndex([]byte{'f','o','o','b','a','r'}) 
+		_ = re.FindSubmatchIndex([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
@@ -317,7 +317,7 @@ func main_regexp() {
 
 	{
 		re := regexp.MustCompile(".*")
-		_ = re.Match([]byte{'f','o','o','b','a','r'}) 
+		_ = re.Match([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
@@ -327,7 +327,7 @@ func main_regexp() {
 
 	{
 		re := MustCompile(".*")
-		_ = re.Match([]byte{'f','o','o','b','a','r'}) 
+		_ = re.Match([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
@@ -337,12 +337,12 @@ func main_regexp() {
 
 	{
 		re := pkg.MustCompile(".*")
-		_ = re.Match([]byte{'f','o','o','b','a','r'}) 
+		_ = re.Match([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
 		re := regexp.MustCompile(".*")
-		_ = re.MatchString(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.Match`
+		_ = re.MatchString(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.Match`
 	}
 
 	{
@@ -352,7 +352,7 @@ func main_regexp() {
 
 	{
 		re := MustCompile(".*")
-		_ = re.MatchString(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.Match`
+		_ = re.MatchString(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.Match`
 	}
 
 	{
@@ -362,7 +362,7 @@ func main_regexp() {
 
 	{
 		re := pkg.MustCompile(".*")
-		_ = re.MatchString(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.Match`
+		_ = re.MatchString(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*regexp\.Regexp\)\.Match`
 	}
 
 	{

@@ -27,8 +27,22 @@ tasks:
 
     generate-mirror-table:
         desc: Generates Assets at testdata
-        cmd: go run ./cmd/internal/mirror-table/ > ./MIRROR_FUNCS.md
-
+        cmds:
+            - go run ./cmd/internal/mirror-table/ > ./MIRROR_FUNCS.md
+            - task: formater_md
+              vars: { FILE: ./MIRROR_FUNCS.md }
+              silent: true
+    formater_md:
+        vars:
+            LOC: ~/.vscode/extensions/esbenp.prettier-vscode-*/node_modules/prettier/bin/prettier.cjs
+        cmd: |
+            for cli in {{.LOC}}; do
+                if [ -f "$cli" ]; then
+                    echo "Using Prettier: $cli"
+                    node "$cli" --write {{.FILE}}
+                    exit $?
+                fi
+            done
     generate-tests:
         desc: Generate Asset MIRROR_FUNCS.md
         cmd: go run ./cmd/internal/tests/ ./testdata
@@ -75,7 +89,7 @@ tasks:
         cmd: go install -trimpath -v -ldflags="-w -s" ./cmd/mirror
 
     # Linter ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    lints: golangci-lint run --no-config ./...
+    lints: golangci-lint run ./...
 
     # Other
     cover:

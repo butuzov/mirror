@@ -58,6 +58,20 @@ var (
 				Returns: []string{"bool"},
 			},
 		},
+		{ // bytes.ContainsFunc:
+			Targets:    checker.Bytes,
+			Type:       checker.Function,
+			Package:    "bytes",
+			Caller:     "ContainsFunc",
+			Args:       []int{0},
+			AltPackage: "strings",
+			AltCaller:  "ContainsFunc",
+
+			Generate: &checker.Generate{
+				Pattern: `ContainsFunc($0, func(rune) bool { return true })`,
+				Returns: []string{"bool"},
+			},
+		},
 		{ // bytes.ContainsAny
 			Targets:    checker.Bytes,
 			Type:       checker.Function,

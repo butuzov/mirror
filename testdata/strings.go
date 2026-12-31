@@ -17,17 +17,17 @@ func main_strings() {
 
 	{
 		
-		_ = strings.Compare("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = strings.Compare("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = strings.Compare(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = strings.Compare(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = strings.Compare(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.Compare`
+		_ = strings.Compare(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.Compare`
 	}
 
 	{
@@ -37,17 +37,17 @@ func main_strings() {
 
 	{
 		
-		_ = Compare("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = Compare("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = Compare(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = Compare(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = Compare(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.Compare`
+		_ = Compare(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.Compare`
 	}
 
 	{
@@ -57,17 +57,17 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.Compare("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = pkg.Compare("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = pkg.Compare(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = pkg.Compare(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = pkg.Compare(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.Compare`
+		_ = pkg.Compare(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.Compare`
 	}
 
 	{
@@ -77,17 +77,17 @@ func main_strings() {
 
 	{
 		
-		_ = strings.Contains("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = strings.Contains("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = strings.Contains(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = strings.Contains(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = strings.Contains(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.Contains`
+		_ = strings.Contains(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.Contains`
 	}
 
 	{
@@ -97,17 +97,17 @@ func main_strings() {
 
 	{
 		
-		_ = Contains("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = Contains("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = Contains(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = Contains(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = Contains(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.Contains`
+		_ = Contains(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.Contains`
 	}
 
 	{
@@ -117,22 +117,22 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.Contains("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = pkg.Contains("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = pkg.Contains(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = pkg.Contains(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = pkg.Contains(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.Contains`
+		_ = pkg.Contains(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.Contains`
 	}
 
 	{
 		
-		_ = strings.ContainsAny(string([]byte{'f','o','o','b','a','r'}),"foobar") // want `avoid allocations with bytes\.ContainsAny`
+		_ = strings.ContainsAny(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") // want `avoid allocations with bytes\.ContainsAny`
 	}
 
 	{
@@ -142,7 +142,7 @@ func main_strings() {
 
 	{
 		
-		_ = ContainsAny(string([]byte{'f','o','o','b','a','r'}),"foobar") // want `avoid allocations with bytes\.ContainsAny`
+		_ = ContainsAny(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") // want `avoid allocations with bytes\.ContainsAny`
 	}
 
 	{
@@ -152,7 +152,7 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.ContainsAny(string([]byte{'f','o','o','b','a','r'}),"foobar") // want `avoid allocations with bytes\.ContainsAny`
+		_ = pkg.ContainsAny(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") // want `avoid allocations with bytes\.ContainsAny`
 	}
 
 	{
@@ -162,7 +162,37 @@ func main_strings() {
 
 	{
 		
-		_ = strings.ContainsRune(string([]byte{'f','o','o','b','a','r'}),'ф') // want `avoid allocations with bytes\.ContainsRune`
+		_ = strings.ContainsFunc(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), func(r rune) bool { return true }) // want `avoid allocations with bytes\.ContainsFunc`
+	}
+
+	{
+		
+		_ = strings.ContainsFunc("foobar", func(r rune) bool { return true }) 
+	}
+
+	{
+		
+		_ = ContainsFunc(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), func(r rune) bool { return true }) // want `avoid allocations with bytes\.ContainsFunc`
+	}
+
+	{
+		
+		_ = ContainsFunc("foobar", func(r rune) bool { return true }) 
+	}
+
+	{
+		
+		_ = pkg.ContainsFunc(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), func(r rune) bool { return true }) // want `avoid allocations with bytes\.ContainsFunc`
+	}
+
+	{
+		
+		_ = pkg.ContainsFunc("foobar", func(r rune) bool { return true }) 
+	}
+
+	{
+		
+		_ = strings.ContainsRune(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),'ф') // want `avoid allocations with bytes\.ContainsRune`
 	}
 
 	{
@@ -172,7 +202,7 @@ func main_strings() {
 
 	{
 		
-		_ = ContainsRune(string([]byte{'f','o','o','b','a','r'}),'ф') // want `avoid allocations with bytes\.ContainsRune`
+		_ = ContainsRune(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),'ф') // want `avoid allocations with bytes\.ContainsRune`
 	}
 
 	{
@@ -182,7 +212,7 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.ContainsRune(string([]byte{'f','o','o','b','a','r'}),'ф') // want `avoid allocations with bytes\.ContainsRune`
+		_ = pkg.ContainsRune(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),'ф') // want `avoid allocations with bytes\.ContainsRune`
 	}
 
 	{
@@ -197,17 +227,17 @@ func main_strings() {
 
 	{
 		
-		_ = strings.Count("foobar", string([]byte{'f','o','o','b','a','r'})) 
+		_ = strings.Count("foobar", string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = strings.Count(string([]byte{'f','o','o','b','a','r'}), "foobar") 
+		_ = strings.Count(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), "foobar") 
 	}
 
 	{
 		
-		_ = strings.Count(string([]byte{'f','o','o','b','a','r'}), string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.Count`
+		_ = strings.Count(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.Count`
 	}
 
 	{
@@ -217,17 +247,17 @@ func main_strings() {
 
 	{
 		
-		_ = Count("foobar", string([]byte{'f','o','o','b','a','r'})) 
+		_ = Count("foobar", string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = Count(string([]byte{'f','o','o','b','a','r'}), "foobar") 
+		_ = Count(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), "foobar") 
 	}
 
 	{
 		
-		_ = Count(string([]byte{'f','o','o','b','a','r'}), string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.Count`
+		_ = Count(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.Count`
 	}
 
 	{
@@ -237,17 +267,17 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.Count("foobar", string([]byte{'f','o','o','b','a','r'})) 
+		_ = pkg.Count("foobar", string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = pkg.Count(string([]byte{'f','o','o','b','a','r'}), "foobar") 
+		_ = pkg.Count(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), "foobar") 
 	}
 
 	{
 		
-		_ = pkg.Count(string([]byte{'f','o','o','b','a','r'}), string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.Count`
+		_ = pkg.Count(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.Count`
 	}
 
 	{
@@ -257,17 +287,17 @@ func main_strings() {
 
 	{
 		
-		_ = strings.EqualFold("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = strings.EqualFold("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = strings.EqualFold(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = strings.EqualFold(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = strings.EqualFold(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.EqualFold`
+		_ = strings.EqualFold(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.EqualFold`
 	}
 
 	{
@@ -277,17 +307,17 @@ func main_strings() {
 
 	{
 		
-		_ = EqualFold("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = EqualFold("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = EqualFold(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = EqualFold(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = EqualFold(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.EqualFold`
+		_ = EqualFold(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.EqualFold`
 	}
 
 	{
@@ -297,17 +327,17 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.EqualFold("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = pkg.EqualFold("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = pkg.EqualFold(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = pkg.EqualFold(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = pkg.EqualFold(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.EqualFold`
+		_ = pkg.EqualFold(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.EqualFold`
 	}
 
 	{
@@ -317,17 +347,17 @@ func main_strings() {
 
 	{
 		
-		_ = strings.HasPrefix("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = strings.HasPrefix("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = strings.HasPrefix(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = strings.HasPrefix(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = strings.HasPrefix(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.HasPrefix`
+		_ = strings.HasPrefix(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.HasPrefix`
 	}
 
 	{
@@ -337,17 +367,17 @@ func main_strings() {
 
 	{
 		
-		_ = HasPrefix("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = HasPrefix("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = HasPrefix(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = HasPrefix(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = HasPrefix(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.HasPrefix`
+		_ = HasPrefix(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.HasPrefix`
 	}
 
 	{
@@ -357,17 +387,17 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.HasPrefix("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = pkg.HasPrefix("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = pkg.HasPrefix(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = pkg.HasPrefix(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = pkg.HasPrefix(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.HasPrefix`
+		_ = pkg.HasPrefix(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.HasPrefix`
 	}
 
 	{
@@ -377,17 +407,17 @@ func main_strings() {
 
 	{
 		
-		_ = strings.HasSuffix("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = strings.HasSuffix("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = strings.HasSuffix(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = strings.HasSuffix(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = strings.HasSuffix(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.HasSuffix`
+		_ = strings.HasSuffix(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.HasSuffix`
 	}
 
 	{
@@ -397,17 +427,17 @@ func main_strings() {
 
 	{
 		
-		_ = HasSuffix("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = HasSuffix("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = HasSuffix(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = HasSuffix(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = HasSuffix(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.HasSuffix`
+		_ = HasSuffix(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.HasSuffix`
 	}
 
 	{
@@ -417,17 +447,17 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.HasSuffix("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = pkg.HasSuffix("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = pkg.HasSuffix(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = pkg.HasSuffix(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = pkg.HasSuffix(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.HasSuffix`
+		_ = pkg.HasSuffix(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.HasSuffix`
 	}
 
 	{
@@ -437,17 +467,17 @@ func main_strings() {
 
 	{
 		
-		_ = strings.Index("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = strings.Index("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = strings.Index(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = strings.Index(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = strings.Index(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.Index`
+		_ = strings.Index(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.Index`
 	}
 
 	{
@@ -457,17 +487,17 @@ func main_strings() {
 
 	{
 		
-		_ = Index("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = Index("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = Index(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = Index(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = Index(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.Index`
+		_ = Index(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.Index`
 	}
 
 	{
@@ -477,22 +507,22 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.Index("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = pkg.Index("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = pkg.Index(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = pkg.Index(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = pkg.Index(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.Index`
+		_ = pkg.Index(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.Index`
 	}
 
 	{
 		
-		_ = strings.IndexAny(string([]byte{'f','o','o','b','a','r'}), "f") // want `avoid allocations with bytes\.IndexAny`
+		_ = strings.IndexAny(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), "f") // want `avoid allocations with bytes\.IndexAny`
 	}
 
 	{
@@ -502,7 +532,7 @@ func main_strings() {
 
 	{
 		
-		_ = IndexAny(string([]byte{'f','o','o','b','a','r'}), "f") // want `avoid allocations with bytes\.IndexAny`
+		_ = IndexAny(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), "f") // want `avoid allocations with bytes\.IndexAny`
 	}
 
 	{
@@ -512,7 +542,7 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.IndexAny(string([]byte{'f','o','o','b','a','r'}), "f") // want `avoid allocations with bytes\.IndexAny`
+		_ = pkg.IndexAny(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), "f") // want `avoid allocations with bytes\.IndexAny`
 	}
 
 	{
@@ -522,7 +552,7 @@ func main_strings() {
 
 	{
 		
-		_ = strings.IndexByte(string([]byte{'f','o','o','b','a','r'}), 'f') // want `avoid allocations with bytes\.IndexByte`
+		_ = strings.IndexByte(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), 'f') // want `avoid allocations with bytes\.IndexByte`
 	}
 
 	{
@@ -532,7 +562,7 @@ func main_strings() {
 
 	{
 		
-		_ = IndexByte(string([]byte{'f','o','o','b','a','r'}), 'f') // want `avoid allocations with bytes\.IndexByte`
+		_ = IndexByte(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), 'f') // want `avoid allocations with bytes\.IndexByte`
 	}
 
 	{
@@ -542,7 +572,7 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.IndexByte(string([]byte{'f','o','o','b','a','r'}), 'f') // want `avoid allocations with bytes\.IndexByte`
+		_ = pkg.IndexByte(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), 'f') // want `avoid allocations with bytes\.IndexByte`
 	}
 
 	{
@@ -552,7 +582,7 @@ func main_strings() {
 
 	{
 		
-		_ = strings.IndexFunc(string([]byte{'f','o','o','b','a','r'}), func(r rune) bool { return true }) // want `avoid allocations with bytes\.IndexFunc`
+		_ = strings.IndexFunc(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), func(r rune) bool { return true }) // want `avoid allocations with bytes\.IndexFunc`
 	}
 
 	{
@@ -562,7 +592,7 @@ func main_strings() {
 
 	{
 		
-		_ = IndexFunc(string([]byte{'f','o','o','b','a','r'}), func(r rune) bool { return true }) // want `avoid allocations with bytes\.IndexFunc`
+		_ = IndexFunc(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), func(r rune) bool { return true }) // want `avoid allocations with bytes\.IndexFunc`
 	}
 
 	{
@@ -572,7 +602,7 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.IndexFunc(string([]byte{'f','o','o','b','a','r'}), func(r rune) bool { return true }) // want `avoid allocations with bytes\.IndexFunc`
+		_ = pkg.IndexFunc(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), func(r rune) bool { return true }) // want `avoid allocations with bytes\.IndexFunc`
 	}
 
 	{
@@ -582,7 +612,7 @@ func main_strings() {
 
 	{
 		
-		_ = strings.IndexRune(string([]byte{'f','o','o','b','a','r'}), rune('ф')) // want `avoid allocations with bytes\.IndexRune`
+		_ = strings.IndexRune(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), rune('ф')) // want `avoid allocations with bytes\.IndexRune`
 	}
 
 	{
@@ -592,7 +622,7 @@ func main_strings() {
 
 	{
 		
-		_ = IndexRune(string([]byte{'f','o','o','b','a','r'}), rune('ф')) // want `avoid allocations with bytes\.IndexRune`
+		_ = IndexRune(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), rune('ф')) // want `avoid allocations with bytes\.IndexRune`
 	}
 
 	{
@@ -602,7 +632,7 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.IndexRune(string([]byte{'f','o','o','b','a','r'}), rune('ф')) // want `avoid allocations with bytes\.IndexRune`
+		_ = pkg.IndexRune(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), rune('ф')) // want `avoid allocations with bytes\.IndexRune`
 	}
 
 	{
@@ -617,17 +647,17 @@ func main_strings() {
 
 	{
 		
-		_ = strings.LastIndex("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = strings.LastIndex("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = strings.LastIndex(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = strings.LastIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = strings.LastIndex(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.LastIndex`
+		_ = strings.LastIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.LastIndex`
 	}
 
 	{
@@ -637,17 +667,17 @@ func main_strings() {
 
 	{
 		
-		_ = LastIndex("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = LastIndex("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = LastIndex(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = LastIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = LastIndex(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.LastIndex`
+		_ = LastIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.LastIndex`
 	}
 
 	{
@@ -657,22 +687,22 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.LastIndex("foobar",string([]byte{'f','o','o','b','a','r'})) 
+		_ = pkg.LastIndex("foobar",string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) 
 	}
 
 	{
 		
-		_ = pkg.LastIndex(string([]byte{'f','o','o','b','a','r'}),"foobar") 
+		_ = pkg.LastIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"foobar") 
 	}
 
 	{
 		
-		_ = pkg.LastIndex(string([]byte{'f','o','o','b','a','r'}),string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with bytes\.LastIndex`
+		_ = pkg.LastIndex(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with bytes\.LastIndex`
 	}
 
 	{
 		
-		_ = strings.LastIndexAny(string([]byte{'f','o','o','b','a','r'}),"f") // want `avoid allocations with bytes\.LastIndexAny`
+		_ = strings.LastIndexAny(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"f") // want `avoid allocations with bytes\.LastIndexAny`
 	}
 
 	{
@@ -682,7 +712,7 @@ func main_strings() {
 
 	{
 		
-		_ = LastIndexAny(string([]byte{'f','o','o','b','a','r'}),"f") // want `avoid allocations with bytes\.LastIndexAny`
+		_ = LastIndexAny(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"f") // want `avoid allocations with bytes\.LastIndexAny`
 	}
 
 	{
@@ -692,7 +722,7 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.LastIndexAny(string([]byte{'f','o','o','b','a','r'}),"f") // want `avoid allocations with bytes\.LastIndexAny`
+		_ = pkg.LastIndexAny(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}),"f") // want `avoid allocations with bytes\.LastIndexAny`
 	}
 
 	{
@@ -702,7 +732,7 @@ func main_strings() {
 
 	{
 		
-		_ = strings.LastIndexByte(string([]byte{'f','o','o','b','a','r'}), 'f') // want `avoid allocations with bytes\.LastIndexByte`
+		_ = strings.LastIndexByte(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), 'f') // want `avoid allocations with bytes\.LastIndexByte`
 	}
 
 	{
@@ -712,7 +742,7 @@ func main_strings() {
 
 	{
 		
-		_ = LastIndexByte(string([]byte{'f','o','o','b','a','r'}), 'f') // want `avoid allocations with bytes\.LastIndexByte`
+		_ = LastIndexByte(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), 'f') // want `avoid allocations with bytes\.LastIndexByte`
 	}
 
 	{
@@ -722,7 +752,7 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.LastIndexByte(string([]byte{'f','o','o','b','a','r'}), 'f') // want `avoid allocations with bytes\.LastIndexByte`
+		_ = pkg.LastIndexByte(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), 'f') // want `avoid allocations with bytes\.LastIndexByte`
 	}
 
 	{
@@ -732,7 +762,7 @@ func main_strings() {
 
 	{
 		
-		_ = strings.LastIndexFunc(string([]byte{'f','o','o','b','a','r'}), func(r rune) bool { return true }) // want `avoid allocations with bytes\.LastIndexFunc`
+		_ = strings.LastIndexFunc(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), func(r rune) bool { return true }) // want `avoid allocations with bytes\.LastIndexFunc`
 	}
 
 	{
@@ -742,7 +772,7 @@ func main_strings() {
 
 	{
 		
-		_ = LastIndexFunc(string([]byte{'f','o','o','b','a','r'}), func(r rune) bool { return true }) // want `avoid allocations with bytes\.LastIndexFunc`
+		_ = LastIndexFunc(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), func(r rune) bool { return true }) // want `avoid allocations with bytes\.LastIndexFunc`
 	}
 
 	{
@@ -752,7 +782,7 @@ func main_strings() {
 
 	{
 		
-		_ = pkg.LastIndexFunc(string([]byte{'f','o','o','b','a','r'}), func(r rune) bool { return true }) // want `avoid allocations with bytes\.LastIndexFunc`
+		_ = pkg.LastIndexFunc(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'}), func(r rune) bool { return true }) // want `avoid allocations with bytes\.LastIndexFunc`
 	}
 
 	{
@@ -762,62 +792,62 @@ func main_strings() {
 
 	{
 		builder := strings.Builder{}
-		_,_ = builder.Write([]byte("foobar")) // want `avoid allocations with \(\*strings\.Builder\)\.WriteString`
+		_, _ = builder.Write([]byte("foobar")) // want `avoid allocations with \(\*strings\.Builder\)\.WriteString`
 	}
 
 	{
 		builder := strings.Builder{}
-		_,_ = builder.Write([]byte{'f','o','o','b','a','r'}) 
+		_, _ = builder.Write([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
 		builder := Builder{}
-		_,_ = builder.Write([]byte("foobar")) // want `avoid allocations with \(\*strings\.Builder\)\.WriteString`
+		_, _ = builder.Write([]byte("foobar")) // want `avoid allocations with \(\*strings\.Builder\)\.WriteString`
 	}
 
 	{
 		builder := Builder{}
-		_,_ = builder.Write([]byte{'f','o','o','b','a','r'}) 
+		_, _ = builder.Write([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
 		builder := pkg.Builder{}
-		_,_ = builder.Write([]byte("foobar")) // want `avoid allocations with \(\*strings\.Builder\)\.WriteString`
+		_, _ = builder.Write([]byte("foobar")) // want `avoid allocations with \(\*strings\.Builder\)\.WriteString`
 	}
 
 	{
 		builder := pkg.Builder{}
-		_,_ = builder.Write([]byte{'f','o','o','b','a','r'}) 
+		_, _ = builder.Write([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
 		builder := strings.Builder{}
-		_,_ = builder.WriteString(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*strings\.Builder\)\.Write`
+		_, _ = builder.WriteString(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*strings\.Builder\)\.Write`
 	}
 
 	{
 		builder := strings.Builder{}
-		_,_ = builder.WriteString("foobar") 
+		_, _ = builder.WriteString("foobar") 
 	}
 
 	{
 		builder := Builder{}
-		_,_ = builder.WriteString(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*strings\.Builder\)\.Write`
+		_, _ = builder.WriteString(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*strings\.Builder\)\.Write`
 	}
 
 	{
 		builder := Builder{}
-		_,_ = builder.WriteString("foobar") 
+		_, _ = builder.WriteString("foobar") 
 	}
 
 	{
 		builder := pkg.Builder{}
-		_,_ = builder.WriteString(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*strings\.Builder\)\.Write`
+		_, _ = builder.WriteString(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*strings\.Builder\)\.Write`
 	}
 
 	{
 		builder := pkg.Builder{}
-		_,_ = builder.WriteString("foobar") 
+		_, _ = builder.WriteString("foobar") 
 	}
 
 }

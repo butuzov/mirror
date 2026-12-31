@@ -12,62 +12,62 @@ import (
 func main_bufio() {
 	{
 		b := bufio.Writer{}
-		_,_ = b.Write([]byte("foobar")) // want `avoid allocations with \(\*bufio\.Writer\)\.WriteString`
+		_, _ = b.Write([]byte("foobar")) // want `avoid allocations with \(\*bufio\.Writer\)\.WriteString`
 	}
 
 	{
 		b := bufio.Writer{}
-		_,_ = b.Write([]byte{'f','o','o','b','a','r'}) 
+		_, _ = b.Write([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
 		b := Writer{}
-		_,_ = b.Write([]byte("foobar")) // want `avoid allocations with \(\*bufio\.Writer\)\.WriteString`
+		_, _ = b.Write([]byte("foobar")) // want `avoid allocations with \(\*bufio\.Writer\)\.WriteString`
 	}
 
 	{
 		b := Writer{}
-		_,_ = b.Write([]byte{'f','o','o','b','a','r'}) 
+		_, _ = b.Write([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
 		b := pkg.Writer{}
-		_,_ = b.Write([]byte("foobar")) // want `avoid allocations with \(\*bufio\.Writer\)\.WriteString`
+		_, _ = b.Write([]byte("foobar")) // want `avoid allocations with \(\*bufio\.Writer\)\.WriteString`
 	}
 
 	{
 		b := pkg.Writer{}
-		_,_ = b.Write([]byte{'f','o','o','b','a','r'}) 
+		_, _ = b.Write([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
 		b := bufio.Writer{}
-		_,_ = b.WriteString(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*bufio\.Writer\)\.Write`
+		_, _ = b.WriteString(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*bufio\.Writer\)\.Write`
 	}
 
 	{
 		b := bufio.Writer{}
-		_,_ = b.WriteString("foobar") 
+		_, _ = b.WriteString("foobar") 
 	}
 
 	{
 		b := Writer{}
-		_,_ = b.WriteString(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*bufio\.Writer\)\.Write`
+		_, _ = b.WriteString(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*bufio\.Writer\)\.Write`
 	}
 
 	{
 		b := Writer{}
-		_,_ = b.WriteString("foobar") 
+		_, _ = b.WriteString("foobar") 
 	}
 
 	{
 		b := pkg.Writer{}
-		_,_ = b.WriteString(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*bufio\.Writer\)\.Write`
+		_, _ = b.WriteString(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*bufio\.Writer\)\.Write`
 	}
 
 	{
 		b := pkg.Writer{}
-		_,_ = b.WriteString("foobar") 
+		_, _ = b.WriteString("foobar") 
 	}
 
 }
