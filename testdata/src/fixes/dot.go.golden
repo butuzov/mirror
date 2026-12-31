@@ -1,0 +1,7 @@
+package fixes
+
+import . "unicode/utf8"
+
+func dot(s string) bool {
+	return ValidString(s) // want `avoid allocations with utf8.ValidString`
+}
