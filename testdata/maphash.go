@@ -17,7 +17,7 @@ func main_maphash() {
 
 	{
 		
-		_ = maphash.Bytes(maphash.MakeSeed(), []byte{'f','o','o','b','a','r'}) 
+		_ = maphash.Bytes(maphash.MakeSeed(), []byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
@@ -27,7 +27,7 @@ func main_maphash() {
 
 	{
 		
-		_ = Bytes(maphash.MakeSeed(), []byte{'f','o','o','b','a','r'}) 
+		_ = Bytes(maphash.MakeSeed(), []byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
@@ -37,12 +37,12 @@ func main_maphash() {
 
 	{
 		
-		_ = pkg.Bytes(maphash.MakeSeed(), []byte{'f','o','o','b','a','r'}) 
+		_ = pkg.Bytes(maphash.MakeSeed(), []byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
 		
-		_ = maphash.String(maphash.MakeSeed(), string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with maphash\.Bytes`
+		_ = maphash.String(maphash.MakeSeed(), string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with maphash\.Bytes`
 	}
 
 	{
@@ -52,7 +52,7 @@ func main_maphash() {
 
 	{
 		
-		_ = String(maphash.MakeSeed(), string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with maphash\.Bytes`
+		_ = String(maphash.MakeSeed(), string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with maphash\.Bytes`
 	}
 
 	{
@@ -62,7 +62,7 @@ func main_maphash() {
 
 	{
 		
-		_ = pkg.String(maphash.MakeSeed(), string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with maphash\.Bytes`
+		_ = pkg.String(maphash.MakeSeed(), string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with maphash\.Bytes`
 	}
 
 	{
@@ -72,62 +72,62 @@ func main_maphash() {
 
 	{
 		h := maphash.Hash{}
-		_,_ = h.Write([]byte("foobar")) // want `avoid allocations with \(\*maphash\.Hash\)\.WriteString`
+		_, _ = h.Write([]byte("foobar")) // want `avoid allocations with \(\*maphash\.Hash\)\.WriteString`
 	}
 
 	{
 		h := maphash.Hash{}
-		_,_ = h.Write([]byte{'f','o','o','b','a','r'}) 
+		_, _ = h.Write([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
 		h := Hash{}
-		_,_ = h.Write([]byte("foobar")) // want `avoid allocations with \(\*maphash\.Hash\)\.WriteString`
+		_, _ = h.Write([]byte("foobar")) // want `avoid allocations with \(\*maphash\.Hash\)\.WriteString`
 	}
 
 	{
 		h := Hash{}
-		_,_ = h.Write([]byte{'f','o','o','b','a','r'}) 
+		_, _ = h.Write([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
 		h := pkg.Hash{}
-		_,_ = h.Write([]byte("foobar")) // want `avoid allocations with \(\*maphash\.Hash\)\.WriteString`
+		_, _ = h.Write([]byte("foobar")) // want `avoid allocations with \(\*maphash\.Hash\)\.WriteString`
 	}
 
 	{
 		h := pkg.Hash{}
-		_,_ = h.Write([]byte{'f','o','o','b','a','r'}) 
+		_, _ = h.Write([]byte{'f', 'o', 'o', 'b', 'a', 'r'}) 
 	}
 
 	{
 		h := maphash.Hash{}
-		_,_ = h.WriteString(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*maphash\.Hash\)\.Write`
+		_, _ = h.WriteString(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*maphash\.Hash\)\.Write`
 	}
 
 	{
 		h := maphash.Hash{}
-		_,_ = h.WriteString("foobar") 
+		_, _ = h.WriteString("foobar") 
 	}
 
 	{
 		h := Hash{}
-		_,_ = h.WriteString(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*maphash\.Hash\)\.Write`
+		_, _ = h.WriteString(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*maphash\.Hash\)\.Write`
 	}
 
 	{
 		h := Hash{}
-		_,_ = h.WriteString("foobar") 
+		_, _ = h.WriteString("foobar") 
 	}
 
 	{
 		h := pkg.Hash{}
-		_,_ = h.WriteString(string([]byte{'f','o','o','b','a','r'})) // want `avoid allocations with \(\*maphash\.Hash\)\.Write`
+		_, _ = h.WriteString(string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})) // want `avoid allocations with \(\*maphash\.Hash\)\.Write`
 	}
 
 	{
 		h := pkg.Hash{}
-		_,_ = h.WriteString("foobar") 
+		_, _ = h.WriteString("foobar") 
 	}
 
 }

@@ -34,14 +34,14 @@ func variate(variance string, oneIsString bool) []string {
 		if oneIsString {
 			// looking for string
 			if variance[i] == '1' {
-				input = `string([]byte{'f','o','o','b','a','r'})`
+				input = `string([]byte{'f', 'o', 'o', 'b', 'a', 'r'})`
 			} else {
 				input = `"foobar"`
 			}
 		} else {
 			// looking for byte
 			if variance[i] == '0' {
-				input = `[]byte{'f','o','o','b','a','r'}`
+				input = `[]byte{'f', 'o', 'o', 'b', 'a', 'r'}`
 			} else {
 				input = `[]byte("foobar")`
 			}
@@ -76,6 +76,7 @@ func GenReturnElements(n int) string {
 		ret = append(ret, '_')
 		if i != (n - 1) {
 			ret = append(ret, ',')
+			ret = append(ret, ' ')
 		}
 	}
 	return string(ret)
