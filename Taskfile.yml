@@ -63,14 +63,16 @@ tasks:
 
     test-summary:
         desc: Run Tests (Summary)
-        cmd: |
-            go test -v -count=1 -race \
-                -failfast \
-                -parallel=2 \
-                -timeout=1m \
-                -covermode=atomic \
-                -coverpkg $(go list ./... | grep -v -E "cmd" | tr "\n" ",") \
-                -coverprofile=coverage.cov --json ./... | tparse -all
+        cmds:
+            - |
+                go test -v -count=1 -race \
+                    -failfast \
+                    -parallel=2 \
+                    -timeout=1m \
+                    -covermode=atomic \
+                    -coverpkg $(go list ./... | grep -v -E "cmd" | tr "\n" ",") \
+                    -coverprofile=coverage.cov --json ./... | tparse -all
+            - go tool cover -func=coverage.cov | tail -1
         ignore_error: true
 
     testcase: go test -v -failfast -count=1 -run "TestAll/{{ .Case }}" ./...
