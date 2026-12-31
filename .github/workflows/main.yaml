@@ -45,6 +45,6 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: latest
